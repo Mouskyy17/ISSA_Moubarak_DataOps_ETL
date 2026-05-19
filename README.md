@@ -123,4 +123,4 @@ Le workflow `.github/workflows/ci.yml` :
 
 ---
 
-*Dr. Abdelhak Touiti — Université — Cours DevOps & DataOps — Jour 2*
+**
