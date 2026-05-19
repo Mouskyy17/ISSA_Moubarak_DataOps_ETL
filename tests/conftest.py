@@ -11,7 +11,7 @@ DATABASE_URL = os.getenv(
 
 # ─── Fixtures pandas (SANS base de donnees) ───────────────────────────────────
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def df_brut():
     """DataFrame brut avec lignes invalides intentionnelles."""
     return pd.DataFrame({
@@ -22,7 +22,7 @@ def df_brut():
         "categorie": ["electronique", "vetements", "maison", "electronique"],
     })
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def df_clean(df_brut):
     """DataFrame apres clean() -- reutilisable dans tous les tests."""
     from src.transform import clean
